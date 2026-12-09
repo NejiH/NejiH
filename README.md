@@ -1,4 +1,5 @@
 <img align="left" src="./img/header_github.png" alt="Hello, I'm Arnaud"/><br><br>
+<img align="left" src="https://ibb.co/KjZz21g4" alt="Hello, I an Arnaud. iOS developper."/><br><br> 
 
 ## 👨‍💻 About Me
 
