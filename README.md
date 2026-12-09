@@ -1,5 +1,4 @@
-<img align="left" src="./img/header_github.png" alt="Hello, I'm Arnaud"/><br><br>
-<img src='https://i.postimg.cc/RWx6Rjdz/github-header-banner.png' border='0' alt='github-header-banner'>
+<img src='https://i.postimg.cc/RWx6Rjdz/github-header-banner.png' border='0' alt='Hey, I am Arnaud, iOS developper!'>
 
 ## 👨‍💻 About Me
 
