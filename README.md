@@ -1,4 +1,4 @@
-<img align="left" src="https://i.postimg.cc/13fG9SN4/github-header-banner.png" alt="Hello, I'm Arnaud, a french iOS developper"/><br>
+<img align="left" src="https://i.postimg.cc/zXnQNnK3/github-header-banner(1).png" alt="Hello, I'm Arnaud, a french iOS developper from Paris"/><br>
 
 ## 👨‍💻 About Me
 
