@@ -4,7 +4,7 @@
 
 - 🎓 I've joined the **Advanced Program** of the **Apple Foundation Program** at Simplon - Paris, France
 - 🌱 I'm passionate about learning how to create accessible and user-friendly apps
-- 💼 Focus iOS development
+- 💼 Native iOS development (Swift, SwiftUI, UIKit)
 
 ## 🛠️ Tech Stack
 
@@ -17,6 +17,9 @@
   <a href="https://developer.apple.com/swiftui/" target="_blank" rel="noreferrer">
     <img src="https://miro.medium.com/v2/resize:fit:384/1*PeFnya42mpOiCvdgm49ifQ.png" alt="swiftui" width="40" height="40"/>
   </a>
+   <a href="https://www.vapor.codes/fr/" target="_blank" rel="noreferrer"> 
+      <img src="https://docs.vapor.codes/assets/vapor-logo.png" alt="vapor" width="40" height="40"/>
+   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
   </a>
